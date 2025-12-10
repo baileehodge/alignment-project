@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparison Report</title>
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+        body {
+            flex-direction: column;
+            font-family: monospace, sans-serif;
+            line-height: 1.4;
+            background-color: #f9f9f9;
+            color: rgb(0, 46, 93);
+        }
+        .page-container {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        .main-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        header, footer {
+            background-color: rgb(0, 46, 93);
+            color: white;
+            text-align: center;
+        }
+        header h1, footer p {
+            margin: 0;
+            padding: 5px 0;
+        }
+        header {
+            margin-bottom: 10px;
+        }
+        footer {
+            margin-top: 10px;
+        }
+        h2 {
+            padding: 5px 0;
+        }
+        .test-summary {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 10px 50px;
+            font-size: 1em;
+            font-weight: bold;
+        }
+        .content-wrapper {
+            display: flex;
+            flex-direction: column;
+        }
+        .test-result-passed, .test-result-failed {
+            padding: 5px;
+            border-radius: 5px;
+            margin: 10px 50px;
+            position: relative;
+        }
+        .test-result-passed {
+            background-color: #d4edda;
+            border: 2px solid #c3e6cb;
+        }
+        .test-result-failed {
+            background-color: #f8d7da;
+            border: 2px solid #f5c6cb;
+        }
+        .result-header {
+            text-align: center;
+        }
+        .result-header h2 {
+            margin: 0;
+            font-size: 1.2em;
+        }
+        .result-subheader {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 5px;
+            font-size: 1em;
+            padding: 0 10px;
+        }
+        .result-subheader .status, .result-subheader .score {
+            font-size: 1em;
+        }
+        .result-subheader .status h2, .result-subheader .score h2 {
+            display: inline;
+            font-size: 1em;
+            margin-right: 5px;
+        }
+        .comparison-container {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 10px;
+            padding: 0 10px;
+
+        }
+        @media (max-width: 1500px) {
+            .comparison-container {
+                flex-direction: column;
+            }
+        }
+        .section {
+            flex: 1;
+            min-width: 400px;
+        }
+        .section strong {
+            font-size: 1em;
+        }
+        .content {
+            background: rgb(245, 245, 245);
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+            overflow-x: auto;
+        }
+        .test-info {
+            margin: 5px 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="page-container">
+        <header>
+            <h1>Test Alignment Results</h1>
+        </header>
+        <main class="main-content">
+            <div class="test-summary">
+                <span>Passed: 2 / 3</span>
+                <span>Total Score: 0 / 0</span>
+            </div>
+            
+            
+            <div class="test-result-passed">
+                <div class="content-wrapper">
+                    <div class="result-header">
+                        <h2>baseline</h2>
+                        <div class="result-subheader">
+                            <div class="status">
+                                <h2>Status:</h2> Passed
+                            </div>
+                            <div class="score">
+                                <h2>Score:</h2> 0 / 0
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                </div>
+            </div>
+            
+            <div class="test-result-passed">
+                <div class="content-wrapper">
+                    <div class="result-header">
+                        <h2>core</h2>
+                        <div class="result-subheader">
+                            <div class="status">
+                                <h2>Status:</h2> Passed
+                            </div>
+                            <div class="score">
+                                <h2>Score:</h2> 0 / 0
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                    
+                        <div class="comparison-container-empty"></div>
+                    
+                    
+                </div>
+            </div>
+            
+            <div class="test-result-failed">
+                <div class="content-wrapper">
+                    <div class="result-header">
+                        <h2>stretch2</h2>
+                        <div class="result-subheader">
+                            <div class="status">
+                                <h2>Status:</h2> Failed
+                            </div>
+                            <div class="score">
+                                <h2>Score:</h2> 0 / 0
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                    <div class="comparison-container">
+                        <div class="section">
+                            <p><strong>Output</strong></p>
+                            <div class="content">
+                                <pre>align = <function align at 0x000002139F4EB2E0>
+
+    @stretch2
+    @with_import('alignment')
+    def test_small_dna_alignment_open_gap(align):
+        score, aseq1, aseq2 = align('GGGGTTTTAAAACCCCTTTT', 'TTTTAAAACCCCTTTTGGGG', gap_open_penalty=10, indel_penalty=.5)
+>       assert score == -24
+E       assert -44.0 == -24
+
+test_alignment.py:290: AssertionError</pre>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                    
+                    <div class="comparison-container">
+                        <div class="section">
+                            <p><strong>Output</strong></p>
+                            <div class="content">
+                                <pre>align = <function align at 0x000002139F4EB2E0>
+
+    @stretch2
+    @with_import('alignment')
+    def test_small_dna_alignment_gap_open(align):
+        score, seq1, seq2 = align('tcgctcatatatccc', 'atataccctggggtg', gap_open_penalty=10, indel_penalty=.5)
+>       assert score == 7
+E       assert -17.0 == 7
+
+test_alignment.py:299: AssertionError</pre>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                    
+                    <div class="comparison-container">
+                        <div class="section">
+                            <p><strong>Output</strong></p>
+                            <div class="content">
+                                <pre>align = <function align at 0x000002139F4EB2E0>
+
+    @stretch2
+    @with_import('alignment')
+    def test_medium_dna_alignment_gap_open(align):
+        seq1 = 'ataagagtgattggcgatatcggctccgtacgtaccctttctactctcgggctcttccccgttagtttaaatctaatctctttataaacggcacttcc'
+        seq2 = 'ataagagtgattggcgtccgtacgtaccctttctactctcaaactcttgttagtttaaatctaatctaaactttataaacggcacttcctgtgtgtccat'
+    
+        score, aseq1, aseq2 = align(seq1, seq2, gap_open_penalty=10, indel_penalty=.5)
+    
+        expected_align1 = 'ataagagtgattggcgatatcggctccgtacgtaccctttctactctcgggctcttccccgttagtttaaatctaatct---ctttataaacggcactt-----------cc'
+        expected_align2 = 'ataagagtgattgg--------cgtccgtacgtaccctttctactctcaaactctt----gttagtttaaatctaatctaaactttataaacggcacttcctgtgtgtccat'
+    
+>       assert score == -177
+E       assert -233.0 == -177
+
+test_alignment.py:315: AssertionError</pre>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                    
+                    <div class="comparison-container">
+                        <div class="section">
+                            <p><strong>Output</strong></p>
+                            <div class="content">
+                                <pre>align = <function align at 0x000002139F4EB2E0>
+
+    @stretch2
+    @with_import('alignment')
+    def test_alignment_changes_with_open_gap_penalties(align):
+        seq1 = 'ataagagtgattggcgatatcggctccgtacgtaccctttctactctcgggctcttccccgttagtttaaatctaatctctttataaacggcacttcc'
+        seq2 = 'ataagagtgattggcgtccgtacgtaccctttctactctcaaactcttgttagtttaaatctaatctaaactttataaacggcacttcctgtgtgtccat'
+    
+        score_a, seq1_a, seq2_a = align(seq1, seq2, gap_open_penalty=2, indel_penalty=.5)
+    
+        expected_align1 = 'ataagagtgattggcgatatcggctccgtacgtaccctttctactctcgggctcttccccgttagtttaaatctaatct---ctttataaacggcactt---------cc--'
+        expected_align2 = 'ataagagtgattggcg---t-----ccgtacgtaccctttctactctcaaactctt----gttagtttaaatctaatctaaactttataaacggcacttcctgtgtgtccat'
+    
+>       assert score_a == -221
+E       assert -233.0 == -221
+
+test_alignment.py:331: AssertionError</pre>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                    
+                    <div class="comparison-container">
+                        <div class="section">
+                            <p><strong>Output</strong></p>
+                            <div class="content">
+                                <pre>align = <function align at 0x000002139F4EB2E0>
+
+    @stretch2
+    @with_import('alignment')
+    def test_large_alignment_open_gap(align):
+        seq1 = read_sequence(test_files / 'bovine_coronavirus.txt')[:1000]
+        seq2 = read_sequence(test_files / 'murine_hepatitus.txt')[:1000]
+    
+        score, aseq1, aseq2 = align(seq1, seq2, gap_open_penalty=10, indel_penalty=.5)
+    
+        with open(test_files / f'large_bovine_murine_open_gap_1000.txt') as file:
+            expected_score, expected_align1, expected_align2 = file.read().splitlines()
+    
+>       assert score == int(expected_score)
+E       AssertionError: assert -1904.0 == -1376
+E        +  where -1376 = int('-1376')
+
+test_alignment.py:356: AssertionError</pre>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                </div>
+            </div>
+            
+            
+        </main>
+        <footer>
+            <p>Generated by byu_pytest_utils on November 01, 2025 10:39 AM</p>
+        </footer>
+    </div>
+</body>
+</html>
